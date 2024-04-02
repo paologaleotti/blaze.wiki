@@ -25,6 +25,12 @@ To compile all entrypoints, you can use the following command:
 make
 ```
 
+## Running on AWS Lambda
+
+Blaze has native support for AWS Lambda, thanks to the full compatibility with the std library we can leverage the official [AWS Lambda http package](https://github.com/aws/aws-lambda-go). 
+
+A ready to use template including AWS SAM template for deploy is aviable in the [feature/serverless](https://github.com/paologaleotti/blaze/tree/feature/serverless) branch
+
 ## Project structure
 
 The project structure is designed to be simple and easy to understand. It is based on the following principles:
