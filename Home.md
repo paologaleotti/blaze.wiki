@@ -4,7 +4,7 @@
 [Blaze](https://github.com/paologaleotti/blaze)🔥 is a Go template that provides a starting point for new projects.
 It is designed to be a simple, yet powerful, foundation for building web applications and APIs.
 
-> ℹ️ This document is valid for **blaze v1.0.0**
+> ℹ️ This document is valid for **blaze v1.1.0**
 
 ## Features
 
@@ -24,9 +24,6 @@ To compile all entrypoints, you can use the following command:
 ```bash
 make
 ```
-
-> Note: In the future, a CLI will be available to scaffold a new project.
-> Stay tuned in the [#internal-tools](https://discord.com/channels/615619288866226374/1203004343096180749) discord channel for updates.
 
 ## Project structure
 
