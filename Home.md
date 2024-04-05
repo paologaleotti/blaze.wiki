@@ -193,15 +193,23 @@ Blaze gives you the freedom to define your own error types and handle them as yo
 // Inside a handler, we can return a default error with the relative status code
 return httpcore.ErrBadRequest, http.StatusBadRequest
 ```
-You can append custom errors or error messages to any Blaze default error.
+You can append custom errors or messages to any Blaze default error.
+
+To append a specific Go Error to a default ApiError, you can use the `.With()` method:
 
 ```go
 if err != nil {
-    // Return a BadRquest error with a custom message appended
-	return httpcore.ErrBadRequest.Msg(err), http.StatusBadRequest
+    // Return a BadRequest error with an error appended
+	return httpcore.ErrBadRequest.With(err), http.StatusBadRequest
 }
 ```
 
+To append a string messsage to a default ApiError, you can use the `.Msg()` method:
+
+```go
+// Return a NotFound error with a custom message appended
+return httpcore.ErrNotFound.Msg("the thing was not found"), http.StatusNotFound
+```
 
 ### Routing
 
