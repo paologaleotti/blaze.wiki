@@ -252,10 +252,10 @@ func MyUselessMiddleware() func(http.Handler) http.Handler {
 ```
 
 You can easily pass your dependencies to the middleware and use them inside the middleware function.
-To apply a middleware to the router, you can use the `roouter.Use` method inside the `init.go` file (so you have all your dependencies to pass).
+To apply a middleware to the router, you can use the `router.Use` method inside the `init.go` file (so you have all your dependencies to pass).
 
 ```go
-func InitService() chi.Router {
+func InitService() http.Handler {
 	util.InitLogger()
 	env := InitEnv()
 	ctx := context.Background()
