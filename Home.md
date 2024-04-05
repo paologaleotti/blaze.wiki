@@ -98,7 +98,7 @@ The controller is then registered in the `init.go` file, where all the dependenc
 Here we also apply the routes to the router. (See [Routing](#routing) section for more details)
 
 ```go
-func InitService() chi.Router {
+func InitService() http.Handler {
 	util.InitLogger()
 	router := httpcore.NewRouter()
 	//env := api.InitEnv() // get typed environment
