@@ -114,6 +114,8 @@ func InitService() http.Handler {
 }
 ```
 
+Note that the InitService function returns a standard `http.Handler`. This is important because it can be used with any library or tool that supports standard Go http!
+
 ### Basic Handler
 
 A blaze handler is a simple method attached to a controller 
