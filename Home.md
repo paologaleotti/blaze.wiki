@@ -141,7 +141,7 @@ func (tc *TodoController) CreateTodo(w http.ResponseWriter, r *http.Request) (an
     // Decode the request body directly into a newTodo variable
 	newTodo, err := httpcore.DecodeBody[models.NewTodo](w, r)
 	if err != nil {
-		return httpcore.ErrBadRequest.Msg(err), http.StatusBadRequest
+		return httpcore.ErrBadRequest.With(err), http.StatusBadRequest
 	}
 
 	todo := &models.Todo{
