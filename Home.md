@@ -128,7 +128,7 @@ By default, blaze uses its own `httpcore` handler wrapper.
 func (c *ApiController) GetTodos(w http.ResponseWriter, r *http.Request) (any, int) {
     // Here we can access the controller dependencies, like our in-memory database
     todos := c.db
-	return todos, http.StatusOK
+    return todos, http.StatusOK
 }
 ```
 
