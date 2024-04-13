@@ -236,7 +236,7 @@ controller dependencies.
 
 ### Middleware
 
-As for the routes, Blaze uses the `chi` package to handle middlewares.
+For middlewares, we can use pre-made `chi` middlewares or write our own using the `http `standard library.
 
 The following is a basic middleware that does nothing.
 
