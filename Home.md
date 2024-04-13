@@ -158,7 +158,7 @@ func (tc *TodoController) CreateTodo(w http.ResponseWriter, r *http.Request) (an
 }
 ```
 
-To handle request parameters, you can use the directly the chi package or the `httpcore` package to decode query parameters.
+You can extract path and query parameters from the request. You can also use the `httpcore` package to decode query parameters.
 
 ```go
 func (tc *TodoController) GetTodo(w http.ResponseWriter, r *http.Request) (any, int) {
