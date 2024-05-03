@@ -4,7 +4,7 @@
 [Blaze](https://github.com/paologaleotti/blaze)🔥 is a Go template that provides a starting point for new projects.
 It is designed to be a simple, yet powerful, foundation for building web applications and APIs.
 
-> ℹ️ This document is valid for **blaze v1.1.0**
+> ℹ️ This document is valid for **blaze v1.2.0**
 
 ## Features
 
