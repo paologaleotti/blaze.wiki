@@ -19,7 +19,14 @@ It is designed to be a simple, yet powerful, foundation for building web applica
 You can scaffold a new project by simply copying the [repository](https://github.com/paologaleotti/blaze) or using it
 as a GitHub template.
 
-To compile all entrypoints, you can use the following command:
+The easiest and best way to scaffold a new project is to use the cli, simply run this command:
+
+```bash
+go run github.com/paologaleotti/blaze-cli@master
+```
+
+
+To compile all entrypoints, you can use the following command in the project directory:
 
 ```bash
 make
@@ -29,7 +36,9 @@ make
 
 Blaze has native support for AWS Lambda, thanks to the full compatibility with the std library we can leverage the official [AWS Lambda http package](https://github.com/aws/aws-lambda-go). 
 
-A ready to use template including AWS SAM template for deploy is aviable in the [feature/serverless](https://github.com/paologaleotti/blaze/tree/feature/serverless) branch
+A ready to use template including AWS SAM template for deploy is aviable in the [feature/serverless](https://github.com/paologaleotti/blaze/tree/feature/serverless) branch.
+
+> Blaze is very fast on serverless environment, averaging `300ms` on a lambda full cold start with the example Todo API and around `1000ms` in a big project using MongoDB and other AWS services.
 
 ## Project structure
 
